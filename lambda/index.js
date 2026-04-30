@@ -5,6 +5,6 @@ exports.handler = async (event) => {
 
     return {
         statusCode: 200,
-        body: "Hola " + nombre + ", bienvenido a mi primera API!"
+        body: "Hola " + nombre + ", bienvenido a mi primera API DESA!"
     }
 }
