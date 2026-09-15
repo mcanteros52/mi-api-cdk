@@ -1,4 +1,5 @@
 # Welcome to your CDK JavaScript project
+Este es un proyecto para entender como funciona CDK en AWS, crear un site y crear un pipeline y entender como funciona un entorno real de produccion.
 
 This is a blank project for CDK development with JavaScript.
 
